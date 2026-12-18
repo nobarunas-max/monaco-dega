@@ -1,0 +1,6 @@
+{
+  "name": "MSR — Monaco Supercar Rental",
+  "description": "Leader in luxury and supercar rental across Monaco, Cannes, Nice, and Saint-Tropez. Interactive 3D HD showroom and 24/7 concierge booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
